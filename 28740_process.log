@@ -1,0 +1,10 @@
+[2026-04-24 05:32:41] [INFO] 开始项目分析
+[2026-04-24 05:32:46] [INFO] 项目语言类型: nodejs
+[2026-04-24 05:32:46] [INFO] 项目是MCP服务端项目，支持stdio协议
+[2026-04-24 05:32:46] [INFO] 项目不是SKILL项目
+[2026-04-24 05:32:46] [INFO] 项目不是MCP代理服务
+[2026-04-24 05:32:46] [INFO] 项目未过期
+[2026-04-24 05:33:16] [INFO] 保存包名: @iflow-mcp/guangxiangdebizi-ppt-mcp
+[2026-04-24 05:34:11] [INFO] 项目构建成功
+[2026-04-24 05:34:11] [INFO] 添加了依赖: pptx-automizer
+[2026-04-24 05:34:22] [INFO] 本地测试成功，发现6个工具: create_presentation, edit_presentation, read_presentation, analyze_presentation, edit_presentation_enhanced, edit_presentation_advanced
