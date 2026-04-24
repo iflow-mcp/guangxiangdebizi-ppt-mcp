@@ -8,3 +8,5 @@
 [2026-04-24 05:34:11] [INFO] 项目构建成功
 [2026-04-24 05:34:11] [INFO] 添加了依赖: pptx-automizer
 [2026-04-24 05:34:22] [INFO] 本地测试成功，发现6个工具: create_presentation, edit_presentation, read_presentation, analyze_presentation, edit_presentation_enhanced, edit_presentation_advanced
+[2026-04-24 05:34:33] [INFO] iflow分支推送成功
+[2026-04-24 05:34:46] [INFO] 上传到NPM官方仓库成功: @iflow-mcp/guangxiangdebizi-ppt-mcp@2.0.0
